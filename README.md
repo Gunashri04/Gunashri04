@@ -31,18 +31,23 @@
 ## 🛠️ Technical Skills
 
 ### Programming Languages
+
 <p><img src="https://skillicons.dev/icons?i=python,cpp,js" /></p>
 
 ### Frontend Development
+
 <p><img src="https://skillicons.dev/icons?i=html,css,react,tailwind,vite" /></p>
 
 ### Backend Development
+
 <p><img src="https://skillicons.dev/icons?i=flask,fastapi,nodejs" /></p>
 
 ### Databases
+
 <p><img src="https://skillicons.dev/icons?i=mysql,mongodb,sqlite" /></p>
 
 ### AI / ML and Data Analytics
+
 <p>
 <img src="https://img.shields.io/badge/Machine_Learning-39D353?style=for-the-badge&logo=scikitlearn&logoColor=black" />
 <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" />
@@ -53,6 +58,7 @@
 </p>
 
 ### Tools and Platforms
+
 <p>
 <img src="https://skillicons.dev/icons?i=git,github,vscode,postman" />
 <img src="https://img.shields.io/badge/Google_Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=black" />
@@ -85,6 +91,16 @@
 <br/>
 
 <img width="70%" src="https://streak-stats.demolab.com?user=Gunashri04&theme=github-dark-blue&hide_border=true&ring=39D353&fire=39D353&currStreakLabel=39D353" />
+
+</div>
+
+---
+
+## 🏆 GitHub Achievements
+
+<div align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=Gunashri04&theme=matrix&no-frame=true&no-bg=true&margin-w=10&column=4" width="100%" alt="GitHub Profile Trophies" />
 
 </div>
 
