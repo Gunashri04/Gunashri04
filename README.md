@@ -7,11 +7,9 @@
 
 ### Software Developer | IT Student | Problem Solver
 
-<p>
 <a href="https://gunashri-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Visit-39D353?style=for-the-badge&logo=vercel&logoColor=white" /></a>
 <a href="https://www.linkedin.com/in/gunashrivenkat04"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 <a href="mailto:gunashri4406@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-</p>
 
 <img src="https://komarev.com/ghpvc/?username=Gunashri04&label=PROFILE+VIEWS&color=39D353&style=flat-square" />
 
@@ -25,7 +23,7 @@
 - 💻 Interested in Software Development and Full-Stack Application Development.
 - 🤖 Exploring Artificial Intelligence, Machine Learning and Data Analytics.
 - 🚀 Enjoy building practical applications that solve real-world problems.
-- 🧠 Focused on strengthening programming, analytical and problem-solving skills.
+- 🧠 Focused on programming, analytical and problem-solving skills.
 - 🌱 Always learning, experimenting and improving.
 
 ---
@@ -33,31 +31,18 @@
 ## 🛠️ Technical Skills
 
 ### Programming Languages
-
-<p>
-<img src="https://skillicons.dev/icons?i=python,cpp,js" />
-</p>
+<p><img src="https://skillicons.dev/icons?i=python,cpp,js" /></p>
 
 ### Frontend Development
-
-<p>
-<img src="https://skillicons.dev/icons?i=html,css,react,tailwind,vite" />
-</p>
+<p><img src="https://skillicons.dev/icons?i=html,css,react,tailwind,vite" /></p>
 
 ### Backend Development
-
-<p>
-<img src="https://skillicons.dev/icons?i=flask,fastapi,nodejs" />
-</p>
+<p><img src="https://skillicons.dev/icons?i=flask,fastapi,nodejs" /></p>
 
 ### Databases
-
-<p>
-<img src="https://skillicons.dev/icons?i=mysql,mongodb,sqlite" />
-</p>
+<p><img src="https://skillicons.dev/icons?i=mysql,mongodb,sqlite" /></p>
 
 ### AI / ML and Data Analytics
-
 <p>
 <img src="https://img.shields.io/badge/Machine_Learning-39D353?style=for-the-badge&logo=scikitlearn&logoColor=black" />
 <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" />
@@ -68,7 +53,6 @@
 </p>
 
 ### Tools and Platforms
-
 <p>
 <img src="https://skillicons.dev/icons?i=git,github,vscode,postman" />
 <img src="https://img.shields.io/badge/Google_Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=black" />
@@ -83,16 +67,10 @@
 |---|---|---|
 | [FARMII](https://github.com/Gunashri04/FARMII) | Farmer Support Platform connecting farmers and hubs. | React, Vite, Express, MongoDB |
 | [CivicPulse-AI](https://github.com/Gunashri04/CivicPulse-AI) | Citizen-focused civic issue reporting and tracking platform. | Next.js, TypeScript, PostgreSQL |
-| [Anomalix](https://github.com/Gunashri04/Anomalix-Credit-Card-Fraud-Detection) | Credit card fraud detection application. | Python, FastAPI, CatBoost, ML |
-| [Career-AI](https://github.com/Gunashri04/Career-AI) | Career recommendation application. | Python, Flask, Machine Learning |
+| [Anomalix](https://github.com/Gunashri04/Anomalix-Credit-Card-Fraud-Detection) | Credit card fraud detection application. | Python, FastAPI, CatBoost |
+| [Career-AI](https://github.com/Gunashri04/Career-AI) | Career recommendation application. | Python, Flask, ML |
 | [Project Management System](https://github.com/Gunashri04/Project-Management-System) | Project and task management application. | React, MongoDB, Socket.io |
-| [FAQ Chatbot](https://github.com/Gunashri04/Retrieval-Based-FAQ-Chatbot) | Retrieval-based chatbot for answering school FAQs. | Python, NumPy, Scikit-learn |
-
-<div align="center">
-<a href="https://github.com/Gunashri04?tab=repositories">
-<img src="https://img.shields.io/badge/Explore_All_Repositories-39D353?style=for-the-badge&logo=github&logoColor=black" />
-</a>
-</div>
+| [FAQ Chatbot](https://github.com/Gunashri04/Retrieval-Based-FAQ-Chatbot) | Retrieval-based chatbot for school FAQs. | Python, NumPy, Scikit-learn |
 
 ---
 
@@ -128,7 +106,11 @@
 
 <p>Watch my GitHub contributions come alive!</p>
 
-<img src="https://raw.githubusercontent.com/Gunashri04/Gunashri04/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Gunashri04/Gunashri04/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Gunashri04/Gunashri04/output/github-contribution-grid-snake.svg" />
+  <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/Gunashri04/Gunashri04/output/github-contribution-grid-snake.svg" />
+</picture>
 
 </div>
 
@@ -148,12 +130,9 @@
 
 <div align="center">
 
-<a href="https://gunashri-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Personal_Portfolio-39D353?style=for-the-badge&logo=vercel&logoColor=white" /></a>
-
+<a href="https://gunashri-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-39D353?style=for-the-badge&logo=vercel&logoColor=white" /></a>
 <a href="https://www.linkedin.com/in/gunashrivenkat04"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-
 <a href="https://github.com/Gunashri04"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
-
 <a href="mailto:gunashri4406@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 
 <br/><br/>
