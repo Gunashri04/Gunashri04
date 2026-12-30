@@ -1,4 +1,4 @@
- 
+
 <div align="center">
 
 # 👋 Hey there! I'm Gunashri V I
@@ -8,15 +8,9 @@
 ### Software Developer | IT Student | Problem Solver
 
 <p>
-  <a href="https://gunashri-portfolio.vercel.app/">
-    <img src="https://img.shields.io/badge/Portfolio-Visit-39D353?style=for-the-badge&logo=vercel&logoColor=white" />
-  </a>
-  <a href="https://www.linkedin.com/in/gunashrivenkat04">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="mailto:gunashri4406@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
+<a href="https://gunashri-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Visit-39D353?style=for-the-badge&logo=vercel&logoColor=white" /></a>
+<a href="https://www.linkedin.com/in/gunashrivenkat04"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="mailto:gunashri4406@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 </p>
 
 <img src="https://komarev.com/ghpvc/?username=Gunashri04&label=PROFILE+VIEWS&color=39D353&style=flat-square" />
@@ -39,21 +33,25 @@
 ## 🛠️ Technical Skills
 
 ### Programming Languages
+
 <p>
 <img src="https://skillicons.dev/icons?i=python,cpp,js" />
 </p>
 
 ### Frontend Development
+
 <p>
 <img src="https://skillicons.dev/icons?i=html,css,react,tailwind,vite" />
 </p>
 
 ### Backend Development
+
 <p>
 <img src="https://skillicons.dev/icons?i=flask,fastapi,nodejs" />
 </p>
 
 ### Databases
+
 <p>
 <img src="https://skillicons.dev/icons?i=mysql,mongodb,sqlite" />
 </p>
@@ -90,11 +88,11 @@
 | [Project Management System](https://github.com/Gunashri04/Project-Management-System) | Project and task management application. | React, MongoDB, Socket.io |
 | [FAQ Chatbot](https://github.com/Gunashri04/Retrieval-Based-FAQ-Chatbot) | Retrieval-based chatbot for answering school FAQs. | Python, NumPy, Scikit-learn |
 
-<p align="center">
-  <a href="https://github.com/Gunashri04?tab=repositories">
-    <img src="https://img.shields.io/badge/Explore_All_Repositories-39D353?style=for-the-badge&logo=github&logoColor=black" />
-  </a>
-</p>
+<div align="center">
+<a href="https://github.com/Gunashri04?tab=repositories">
+<img src="https://img.shields.io/badge/Explore_All_Repositories-39D353?style=for-the-badge&logo=github&logoColor=black" />
+</a>
+</div>
 
 ---
 
@@ -106,15 +104,29 @@
 
 <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Gunashri04&layout=compact&theme=github_dark&hide_border=true&title_color=39D353" />
 
+<br/>
+
 <img width="70%" src="https://streak-stats.demolab.com?user=Gunashri04&theme=github-dark-blue&hide_border=true&ring=39D353&fire=39D353&currStreakLabel=39D353" />
 
 </div>
 
 ---
 
-## 🐍 Contribution Activity
+## 📈 Contribution Activity Graph
 
 <div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Gunashri04&bg_color=0d1117&color=39D353&line=39D353&point=ffffff&area=true&hide_border=true" width="100%" alt="GitHub Activity Graph" />
+
+</div>
+
+---
+
+## 🐍 Contribution Snake
+
+<div align="center">
+
+<p>Watch my GitHub contributions come alive!</p>
 
 <img src="https://raw.githubusercontent.com/Gunashri04/Gunashri04/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake" />
 
@@ -136,24 +148,18 @@
 
 <div align="center">
 
-<a href="https://gunashri-portfolio.vercel.app/">
-<img src="https://img.shields.io/badge/Personal_Portfolio-39D353?style=for-the-badge&logo=vercel&logoColor=white" />
-</a>
+<a href="https://gunashri-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Personal_Portfolio-39D353?style=for-the-badge&logo=vercel&logoColor=white" /></a>
 
-<a href="https://www.linkedin.com/in/gunashrivenkat04">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
+<a href="https://www.linkedin.com/in/gunashrivenkat04"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 
-<a href="https://github.com/Gunashri04">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
+<a href="https://github.com/Gunashri04"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
 
-<a href="mailto:gunashri4406@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
+<a href="mailto:gunashri4406@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 
-<br/>
+<br/><br/>
 
-### ✨ "Learning. Building. Innovating."
+### ✨ Learning. Building. Innovating.
 
-<img src="https://capsule-render.vercel
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:39D353,100:0D1117&height=100&section=footer" />
+
+</div>
